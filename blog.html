@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Blog posts and weekly reflections by Oluwaseyi Elujoba." />
+  <title>OE Design | Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html">OE <span>Design</span></a>
+      <button class="hamburger" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="toggle-track"><span class="toggle-thumb"></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section">
+    <h1>Course Blog</h1>
+    <p class="lead">Documenting weekly insights on communication, media production, and web development.</p>
+
+    <section class="blog-controls">
+      <label for="blog-search">Search posts</label>
+      <input id="blog-search" type="search" placeholder="Search by title or topic..." />
+    </section>
+
+    <section aria-live="polite">
+      <div id="blog-list" class="card-grid"></div>
+      <p id="empty-state" class="hidden">No posts match your search.</p>
+    </section>
+
+    <section class="section">
+      <h2>Add a Draft Entry</h2>
+      <form id="blog-form" class="blog-form">
+        <label>
+          Title
+          <input required name="title" type="text" maxlength="80" />
+        </label>
+        <label>
+          Topic
+          <input required name="topic" type="text" maxlength="40" />
+        </label>
+        <label>
+          Summary
+          <textarea required name="summary" rows="4" maxlength="240"></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Save Post</button>
+      </form>
+      <p class="form-note">Posts are stored in your browser using localStorage.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> OE Design. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Medium">Medium</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
