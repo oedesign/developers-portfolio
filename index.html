@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="OE Design portfolio showcasing web development, writing, and media projects." />
+  <title>OE Design | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html">OE <span>Design</span></a>
+      <button class="hamburger" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="toggle-track"><span class="toggle-thumb"></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container">
+      <p class="eyebrow">Professional Portfolio</p>
+      <h1>Building clear digital experiences through design and development.</h1>
+      <p class="lead">I’m Oluwaseyi Elujoba, a front-end developer and storyteller creating responsive, user-focused websites and media content.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="projects.html">View Projects</a>
+        <a class="btn btn-secondary" href="blog.html">Read Blog</a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <h2>Featured Work</h2>
+        <a href="projects.html">See full portfolio →</a>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Video Script & Production</h3>
+          <p>Structured scriptwriting and embedded video storytelling focused on audience engagement and message clarity.</p>
+        </article>
+        <article class="card">
+          <h3>Press & News Writing</h3>
+          <p>Professional press release and journalistic article pieces demonstrating concise and impactful communication.</p>
+        </article>
+        <article class="card">
+          <h3>Feature Article & Newsletter</h3>
+          <p>Long-form content strategy and publication-ready newsletters designed for readability and relevance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2>What this site includes</h2>
+          <ul class="feature-list">
+            <li>Responsive pages built with semantic HTML, CSS, and JavaScript</li>
+            <li>Accessible mobile navigation with animated hamburger menu</li>
+            <li>Dark mode toggle with smooth transitions</li>
+            <li>Blog system for weekly course entries</li>
+          </ul>
+        </div>
+        <div class="highlight-box">
+          <h3>Open to internships and collaborations</h3>
+          <p>Interested in web design, content strategy, or media production partnerships? Let’s connect.</p>
+          <a class="btn btn-primary" href="about.html#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> OE Design. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Medium">Medium</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
